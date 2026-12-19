@@ -9,7 +9,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 
 | Platform | Total Solved | Easy | Medium | Hard | Basic/School | Rank / Score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [LeetCode](https://leetcode.com/u/9XcTd61ENi/) | 72 | 48 | 21 | 3 | - | #2,241,075 |
-| [GeeksforGeeks](https://www.geeksforgeeks.org/profile/priyankkatiyar) | 241 | 92 | 25 | 1 | 123 | Score: 433 |
-| **Total** | **313** | **140** | **46** | **4** | **123** | - |
+| [LeetCode](https://leetcode.com/u/9XcTd61ENi/) | 73 | 49 | 21 | 3 | - | #2,234,316 |
+| [GeeksforGeeks](https://www.geeksforgeeks.org/profile/priyankkatiyar) | 246 | 84 | 25 | 1 | 136 | Score: 443 |
+| **Total** | **319** | **133** | **46** | **4** | **136** | - |
 <!-- COMMITDSA_END -->
